@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f9f7">
+<meta name="description" content="Ahmad Nur Habib — Multimedia Computing developer portfolio covering AI, IoT, software and game development.">
+<title>Habib — Developer Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+<script src="projects.js" defer></script>
+<script src="gallery.js" defer></script><script src="app.js" defer></script>
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
+<a class="brand" href="#home"><span class="monogram">nh<span>.</span></span><span class="brand-text">Nur Habib</span></a>
+<div class="nav-links" id="nav-links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a></div>
+<div class="nav-actions"><a class="header-resume" href="resume.html">Resume</a><button id="menu-toggle" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+</nav></header>
+<main id="main">
+<section id="home" class="hero wrap">
+<div class="hero-content">
+<div class="eyebrow"><span class="status-dot"></span> Open to graduate opportunities <span class="divider"></span> Malaysia</div>
+<h1>Building things<br>that <em>work.</em></h1>
+<p class="hero-intro">Hi, I'm <strong>Ahmad Nur Habib bin Mohd Sidek</strong> — a Multimedia Computing undergraduate building practical solutions across AI, IoT, software and interactive experiences.</p>
+<div class="hero-buttons"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="resume.html">View resume</a></div>
+<div class="hero-foot"><a href="https://github.com/HabibCode01" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmad-nur-habib-mohd-sidek-900119405/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#contact">Contact</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="art-top"><span>HABIB / DEVELOPER</span><span>MY · 2026</span></div>
+<div class="orbital"><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="ring ring-three"></div><div class="core"><span>idea</span><span> to </span><strong>impact.</strong></div><div class="node n-ai"><i></i>AI &amp; CV</div><div class="node n-iot"><i></i>Website</div><div class="node n-dev"><i></i>Mobile App</div><div class="node n-game"><i></i>Games</div></div>
+<div class="art-bottom"><span class="art-signal"><i></i><i></i><i></i><i></i></span><span>DESIGN · BUILD · TEST</span></div>
+</div>
+</section>
+<div class="strip"><div class="wrap strip-inner"><span class="strip-label">Currently working with</span><div class="stack-line"><span>Python</span><span>Flutter</span><span>Unity</span><span>CVAT</span><span>Raspberry Pi</span><span>AWS</span></div></div></div>
+<section id="work" class="section wrap">
+<div class="section-head reveal"><div><h2>Selected <span>projects.</span></h2></div><p>Explore practical projects across my core disciplines. Each case study explains my contributions, tools and implementation.</p></div>
+<div class="filter-bar" role="group" aria-label="Filter projects"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All work</button><button class="filter" type="button" data-filter="ai" aria-pressed="false">AI &amp; Computer Vision</button><button class="filter" type="button" data-filter="web" aria-pressed="false">Website</button><button class="filter" type="button" data-filter="iot" aria-pressed="false">IoT dashboards</button><button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile App</button><button class="filter" type="button" data-filter="game" aria-pressed="false">Game Development</button></div>
+<div class="results-line"><span id="project-count" aria-live="polite"></span><span>Click a project to see details</span></div>
+<div class="project-grid" id="projects"></div>
+<noscript><p>Enable JavaScript to explore individual case studies.</p></noscript>
+</section>
+<section id="experience" class="section section-alt"><div class="wrap">
+<div class="section-head reveal"><div><p class="kicker">Experience</p><h2>Learning by <span>doing.</span></h2></div><p>Hands-on industrial training, from engineering systems to software development.</p></div>
+<div class="experience-list">
+<article class="experience-card reveal"><div class="experience-date"><span>Aug 2026 – Jan 2027</span><small>Scheduled end: 15 Jan 2027</small></div><div><p class="company">SMART ACADEMIC ENGINEERING &amp; MANAGEMENT (SAEM)</p><h3>Industrial Training Intern</h3><p>Contributed to software, computer vision and IoT projects, including mobile attendance systems, model annotation and testing, embedded prototypes and interactive educational applications.</p><ul><li>Prepared image and video datasets in CVAT and Edge Impulse; checked annotation quality and model behaviour.</li><li>Worked on Flutter, AWS-backed application workflows and Raspberry Pi / ESP32 integrations.</li><li>Developed and tested interactive software, dashboards and game features.</li></ul></div></article>
+<article class="experience-card reveal"><div class="experience-date"><span>Jul – Nov 2022</span></div><div><p class="company">REALMART SDN. BHD.</p><h3>Industrial Training Intern</h3><p>Supported maintenance planning, technical documentation and digital record management for commercial fire-safety equipment.</p></div></article>
+</div></div></section>
+<section id="skills" class="section wrap">
+<div class="section-head reveal"><div><p class="kicker">Technical toolkit</p><h2>Tools I work <span>with.</span></h2></div><p>My skill set combines hands-on hardware, software engineering, data preparation and interactive development.</p></div>
+<div class="skill-grid">
+<article class="skill-box reveal"><div class="skill-icon">[ ]</div><h3>AI &amp; Computer Vision</h3><p>Data annotation, object detection, model testing and evaluation.</p><div class="tags"><span>Python</span><span>CVAT</span><span>Edge Impulse</span><span>Google Colab</span><span>OpenCV</span></div></article>
+<article class="skill-box reveal"><div class="skill-icon">∿</div><h3>IoT &amp; Embedded</h3><p>Sensor integration, embedded prototypes and device communication.</p><div class="tags"><span>ESP32</span><span>Arduino</span><span>Raspberry Pi</span><span>BLE</span><span>C/C++</span></div></article>
+<article class="skill-box reveal"><div class="skill-icon">&lt;/&gt;</div><h3>Software &amp; Cloud</h3><p>Mobile and web applications, APIs, databases and cloud services.</p><div class="tags"><span>Flutter</span><span>Dart</span><span>PHP</span><span>JavaScript</span><span>Firebase</span><span>AWS</span><span>PostgreSQL</span><span>MySQL</span></div></article>
+<article class="skill-box reveal"><div class="skill-icon">+</div><h3>Game Development</h3><p>Gameplay implementation, UI, state systems and testing.</p><div class="tags"><span>Unity</span><span>C#</span><span>Roblox Studio</span><span>Luau</span><span>PixiJS</span><span>Git</span></div></article>
+</div></section>
+<section id="about" class="section section-alt"><div class="wrap about-grid">
+<div class="about-copy reveal"><p class="kicker">About me</p><h2>Engineering meets <span>computing.</span></h2><p>I'm completing my bachelor's degree in Multimedia Computing at UTHM, bringing together my mechatronics background and interest in building software that connects to the real world.</p><p>I enjoy taking a system from idea to implementation — whether that means preparing a computer vision dataset, connecting a sensor, shipping a mobile interface or designing a game mechanic.</p><a class="text-link" href="resume.html">Full resume</a></div>
+<div class="education reveal"><h3>Education</h3><div class="edu-item"><p class="edu-name">Bachelor of Computer Science (Multimedia Computing)</p><p>Universiti Tun Hussein Onn Malaysia</p><span>CGPA 3.24</span></div><div class="edu-item"><p class="edu-name">Diploma in Mechatronic Engineering</p><p>Politeknik Merlimau Melaka</p><span>CGPA 3.40</span></div><div class="edu-item"><p class="edu-name">CCNA: Introduction to Networks</p><p>Cisco Networking Academy · Oct 2025</p></div></div>
+</div></section>
+<section id="contact" class="section wrap"><div class="contact-panel reveal"><div><p class="kicker">Let's connect</p><h2>Ready for the<br><span>next challenge.</span></h2><p>Open to graduate roles in software development, AI / computer vision, IoT and game development.</p></div><div class="contact-links"><a class="button primary" href="https://www.linkedin.com/in/ahmad-nur-habib-mohd-sidek-900119405/" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a><a class="button secondary" href="https://github.com/HabibCode01" target="_blank" rel="noopener noreferrer">Explore GitHub</a><a class="button secondary" href="resume.html">View resume</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="monogram">nh<span>.</span></span><span>Nur Habib</span></a><a href="#home">Back to top</a></div></footer>
+<dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title"><div class="dialog-shell"><div class="dialog-top"><span class="kicker">Project case study</span><button class="close-button" type="button" aria-label="Close project">×</button></div><div id="case-content"></div></div></dialog>
+</body>
+</html>

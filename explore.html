@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#201612">
+<meta name="description" content="Explore Ahmad Nur Habib bin Mohd Sidek's interactive pixel-art developer portfolio.">
+<title>Habib's Dev World | Ahmad Nur Habib bin Mohd Sidek</title>
+<link rel="icon" href="portrait.png">
+<link rel="stylesheet" href="explore.css">
+<script src="projects.js" defer></script>
+<script src="gallery.js" defer></script><script src="pixel-art.js" defer></script><script src="explore.js" defer></script>
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<a href="#project-directory" class="skip" id="skip-projects">Skip to projects</a>
+<header class="topbar">
+  <div class="identity"><img src="portrait.png" alt="" class="portrait" width="46" height="46"><div><strong>Ahmad Nur Habib bin Mohd Sidek</strong><span>Multimedia Computing &middot; Malaysia</span></div></div>
+  <nav class="header-actions" aria-label="Portfolio links">
+    <a href="resume.html" class="head-btn resume-link">Resume</a>
+    <a href="https://github.com/HabibCode01" target="_blank" rel="noopener noreferrer" class="head-btn social">GitHub</a>
+    <a href="https://www.linkedin.com/in/ahmad-nur-habib-mohd-sidek-900119405/" target="_blank" rel="noopener noreferrer" class="head-btn social">LinkedIn</a>
+    <button type="button" class="head-btn" id="sound-button" aria-pressed="false"><span class="sound-icon" aria-hidden="true">♪</span> <span id="sound-label">Sound off</span></button>
+    <button type="button" class="head-btn help-button" id="help-button" aria-label="How to play">?</button>
+  </nav>
+</header>
+<main class="world-shell">
+  <div class="world-title"><div><h1>Habib&#8217;s Dev World<span>.</span></h1><p>Walk to a station or select a district to explore my work.</p></div><button type="button" class="directory-btn" id="directory-button">All projects <span id="project-total">17</span></button></div>
+  <section class="game-card" aria-label="Interactive pixel-art portfolio">
+    <div class="game-view" id="game-view">
+      <canvas id="game-canvas" tabindex="0" aria-label="Pixel-art side scrolling portfolio. Use A and D or left and right arrows to walk, Shift to run, Space to jump, and E to open a nearby project."></canvas>
+      <div class="game-hud">
+        <div class="location-hud"><i id="zone-dot"></i><div><span id="location-label">Welcome Plaza</span><strong id="location-subtitle">Start exploring</strong></div></div>
+        <div class="discovery-hud"><strong id="discovered-count">0 / 17</strong><span>Projects discovered</span><div class="tiny-progress"><i id="progress-fill"></i></div></div>
+      </div>
+      <div id="loading-screen" class="loading-screen"><div class="loader-pixel"><i></i><i></i><i></i></div><strong>Building the world…</strong></div>
+      <div id="tutorial" class="tutorial"><p class="desktop-hint"><kbd>A</kbd> <kbd>D</kbd> Walk <kbd>Space</kbd> Jump <kbd>E</kbd> Open project</p><p class="mobile-hint">Tap a station or use the map below.</p><button id="close-tutorial" type="button" aria-label="Dismiss tutorial">&times;</button></div>
+      <button type="button" id="interact-prompt" class="interact-prompt" hidden><kbd>E</kbd><span><small>View project</small><strong id="interact-title"></strong></span></button>
+      <div class="mobile-controls" aria-label="On-screen controls">
+        <div class="movement-group"><button type="button" data-control="left" aria-label="Walk left">◀</button><button type="button" data-control="right" aria-label="Walk right">▶</button><button type="button" data-control="run" aria-label="Run">RUN</button></div>
+        <div class="action-group"><button type="button" data-control="jump" aria-label="Jump">JUMP</button><button type="button" data-control="interact" aria-label="Interact" disabled>OPEN</button></div>
+      </div>
+      <noscript><div class="no-script">Enable JavaScript to explore the world.</div></noscript>
+    </div>
+    <div class="world-map">
+      <div class="map-heading"><div><strong>World map</strong><span>Fast travel to a zone</span></div><button class="map-home" id="home-button" type="button">Home</button></div>
+      <div class="map-route" aria-label="Fast travel">
+<button type="button" class="map-zone" data-zone="ai"><img width="48" height="46" alt="" src="ai.png"><span><strong>AI Research Lab</strong><small id="zone-count-ai">0 / 4 discovered</small></span></button>
+<button type="button" class="map-zone" data-zone="web"><img width="48" height="46" alt="" src="web.png"><span><strong>Website</strong><small id="zone-count-web">0 / 7 discovered</small></span></button>
+<button type="button" class="map-zone" data-zone="mobile"><img width="48" height="46" alt="" src="mobile.png"><span><strong>Mobile App</strong><small id="zone-count-mobile">0 / 2 discovered</small></span></button>
+<button type="button" class="map-zone" data-zone="game"><img width="48" height="46" alt="" src="game.png"><span><strong>Game Arcade</strong><small id="zone-count-game">0 / 4 discovered</small></span></button>
+</div></div></section>
+  <div class="keyboard-bar"><span><kbd>A</kbd> <kbd>D</kbd> / <kbd>←</kbd> <kbd>→</kbd> Move</span><span><kbd>Shift</kbd> Run</span><span><kbd>Space</kbd> Jump</span><span><kbd>E</kbd> Open station</span><span><kbd>Esc</kbd> Close panel</span></div>
+</main>
+<dialog id="project-dialog" class="world-dialog" aria-labelledby="project-title">
+  <div class="dialog-inner"><header class="dialog-header"><div><p class="dialog-eyebrow" id="project-zone">Project station</p><h2 id="project-title"></h2></div><button type="button" class="dialog-close" aria-label="Close project">×</button></header><div id="project-detail"></div></div>
+</dialog>
+<dialog id="project-directory" class="world-dialog directory-dialog" aria-labelledby="directory-title">
+  <div class="dialog-inner"><header class="dialog-header"><div><p class="dialog-eyebrow">World directory</p><h2 id="directory-title">All projects</h2></div><button type="button" class="dialog-close" aria-label="Close directory">×</button></header><div class="scopes" role="group" aria-label="Filter by district"><button data-scope="all" aria-pressed="true">All</button><button data-scope="ai">AI</button><button data-scope="web">Website</button><button data-scope="iot">IoT dashboards</button><button data-scope="mobile">Mobile App</button><button data-scope="game">Game</button></div><div id="directory-list" class="directory-list"></div></div>
+</dialog>
+<dialog id="help-dialog" class="world-dialog help-dialog" aria-labelledby="help-title">
+  <div class="dialog-inner"><header class="dialog-header"><div><p class="dialog-eyebrow">Controls</p><h2 id="help-title">How to explore</h2></div><button type="button" class="dialog-close" aria-label="Close help">×</button></header>
+  <div class="control-list"><div><span><kbd>A</kbd> <kbd>D</kbd> or arrows</span><strong>Move left / right</strong></div><div><span><kbd>Shift</kbd></span><strong>Run</strong></div><div><span><kbd>Space</kbd> or Up</span><strong>Jump</strong></div><div><span><kbd>E</kbd></span><strong>Open nearby project</strong></div><div><span><kbd>Esc</kbd></span><strong>Close panel</strong></div><div><span>Click a station</span><strong>Walk to it and open it</strong></div><div><span>World map</span><strong>Fast travel</strong></div></div><label class="motion-setting"><input type="checkbox" id="motion-toggle"> Reduce decorative motion</label><p class="help-note">You can also browse every project directly using the All projects button. On touchscreens, use the movement and action controls. Discovery progress is saved in your browser when storage is available.</p></div>
+</dialog>
+<div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>
